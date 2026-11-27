@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Numan Nur Helaly | Software Engineering Student</title>
+	<meta name="description" content="Portfolio of Numan Nur Helaly, a Computer Science and Engineering student at AIUB majoring in Software Engineering. Projects in Java, C++ and Python, work experience and contact details.">
+	<meta name="author" content="Numan Nur Helaly">
+	<meta name="theme-color" content="#0f141c">
+	<script>
+		(function(){
+			var d=document.documentElement; d.classList.add("js");
+			var t=null; try{t=localStorage.getItem("theme")}catch(e){}
+			if(!t) t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light";
+			d.setAttribute("data-theme",t);
+		})();
+	</script>
+
+	<meta property="og:type" content="website">
+	<meta property="og:title" content="Numan Nur Helaly | Software Engineering Student">
+	<meta property="og:description" content="Projects, experience and contact details of Numan Nur Helaly, CSE student at AIUB, Dhaka.">
+	<meta property="og:image" content="https://numannurhelaly.github.io/img/og.jpg">
+	<meta property="og:url" content="https://numannurhelaly.github.io/">
+	<meta name="twitter:card" content="summary_large_image">
+
+	<link rel="icon" type="image/png" href="img/favicon.png">
+	<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+	<link rel="preload" href="fonts/ibm-plex-serif-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+	<link rel="preload" href="fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+	<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+<symbol id="i-github" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></symbol>
+<symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></symbol>
+<symbol id="i-facebook" viewBox="0 0 24 24"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></symbol>
+<symbol id="i-instagram" viewBox="0 0 24 24"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+<symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></symbol>
+<symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19V5"/><path d="m6 11 6-6 6 6"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+<symbol id="i-close" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+<symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+<symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></symbol>
+<symbol id="i-github-arrow" viewBox="0 0 24 24"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></symbol>
+</svg>
+	<div class="progress" id="progress" aria-hidden="true"></div>
+	<a class="skip-link" href="#main">Skip to content</a>
+
+	<!-- ============ HEADER ============ -->
+	<header class="site-header" id="top">
+		<div class="wrap header-row">
+			<a href="#home" class="brand" aria-label="Numan Nur Helaly, home"><img src="img/logo-trim.png" alt="Numan Nur Helaly" width="241" height="46"></a>
+
+			<nav class="nav" id="nav" aria-label="Main">
+				<ul>
+					<li><a href="#about">About</a></li>
+					<li><a href="#experience">Experience</a></li>
+					<li><a href="#projects">Projects</a></li>
+					<li><a href="#skills">Skills</a></li>
+					<li><a href="#contact">Contact</a></li>
+				</ul>
+				<a class="btn btn-small btn-outline nav-resume" href="Numan-Nur-Helaly-Resume.pdf" download>
+					<svg class="i"><use href="#i-download"/></svg> Resume
+				</a>
+			</nav>
+
+			<div class="header-actions">
+				<button class="theme-btn" id="theme-btn" type="button" aria-label="Switch to dark mode" title="Switch theme">
+					<svg class="i i-moon"><use href="#i-moon"/></svg>
+					<svg class="i i-sun"><use href="#i-sun"/></svg>
+				</button>
+				<button class="menu-btn" id="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+					<svg class="i i-open"><use href="#i-menu"/></svg>
+					<svg class="i i-close"><use href="#i-close"/></svg>
+				</button>
+			</div>
+		</div>
+	</header>
+
+	<main id="main">
+
+	<!-- ============ HOME ============ -->
+	<section class="hero" id="home">
+		<div class="wrap hero-grid">
+			<div class="hero-copy">
+				<p class="hello">Hello, I'm</p>
+				<h1>Numan Nur Helaly</h1>
+				<p class="role">Software engineering student at AIUB, Dhaka</p>
+				<p class="typed" aria-live="off"><span>I am a</span> <b id="typed">Java and C++ programmer</b><span class="caret"></span></p>
+				<p class="lead">I build desktop and web applications in Java, C++ and Python, and I am moving deeper into artificial intelligence. Outside the lab I organise performing-arts events and photograph people and places.</p>
+				<div class="cta-row">
+					<a class="btn btn-primary" href="#projects">View projects <svg class="i"><use href="#i-arrow"/></svg></a>
+					<a class="btn btn-outline" href="Numan-Nur-Helaly-Resume.pdf" download><svg class="i"><use href="#i-download"/></svg> Download resume</a>
+				</div>
+				<ul class="social" aria-label="Social profiles">
+					<li><a href="https://github.com/numannurhelaly" aria-label="GitHub" rel="noopener" target="_blank"><svg class="i"><use href="#i-github"/></svg></a></li>
+					<li><a href="https://www.linkedin.com/in/numan-nur-helaly-aa6734338" aria-label="LinkedIn" rel="noopener" target="_blank"><svg class="i"><use href="#i-linkedin"/></svg></a></li>
+					<li><a href="https://www.facebook.com/numan.helaly/" aria-label="Facebook" rel="noopener" target="_blank"><svg class="i"><use href="#i-facebook"/></svg></a></li>
+					<li><a href="https://www.instagram.com/numan.helaly?igsh=NWNndDV5eWM1N3Zk&amp;utm_source=qr" aria-label="Instagram" rel="noopener" target="_blank"><svg class="i"><use href="#i-instagram"/></svg></a></li>
+				</ul>
+			</div>
+
+			<div class="hero-art">
+				<img src="img/numan-cutout.webp" alt="Portrait of Numan Nur Helaly in a navy blazer" width="900" height="1227" fetchpriority="high">
+			</div>
+		</div>
+
+		<div class="wrap">
+			<dl class="facts">
+				<div><dt>Studying</dt><dd>B.Sc. in Computer Science and Engineering</dd></div>
+				<div><dt>University</dt><dd>American International University-Bangladesh</dd></div>
+				<div><dt>Major</dt><dd>Software Engineering</dd></div>
+				<div><dt>Based in</dt><dd>Dhaka, Bangladesh</dd></div>
+			</dl>
+		</div>
+	</section>
+
+	<!-- ============ ABOUT ============ -->
+	<section class="section" id="about">
+		<div class="wrap about-grid">
+			<div class="about-photo reveal reveal-left">
+				<div class="slider" id="slider" aria-roledescription="carousel" aria-label="Photos of Numan">
+					<div class="slides">
+						<img class="is-active" src="img/portrait-1.webp" alt="Numan Nur Helaly standing against a curved wall" width="1000" height="1333">
+						<img src="img/portrait-2.webp" alt="Numan Nur Helaly in a navy blazer outdoors" width="1000" height="1333" loading="lazy">
+						<!-- To add a photo: put the file in the img folder and copy one <img> line above. Only the first one needs class="is-active". -->
+					</div>
+					<div class="slider-dots" id="slider-dots"></div>
+				</div>
+			</div>
+			<div class="about-text reveal reveal-right">
+				<h2>About me</h2>
+				<p class="big">I turn a plain requirement into a working program, and I like to understand why it works.</p>
+				<p>I am a Computer Science and Engineering student at American International University-Bangladesh (AIUB), majoring in Software Engineering. My team projects include FoodFlow, a restaurant management system in Java, and I enjoy designing the data and screens behind everyday services.</p>
+				<p>I am now widening my focus to artificial intelligence, with the aim of building tools that are reliable, easy to use and useful to the people who rely on them. Years of event organising, volunteering and photography have also taught me to plan carefully, work in a team and deliver on time.</p>
+
+				<h3 class="sub">Education</h3>
+				<ol class="edu">
+					<li>
+						<div class="edu-when">2023 to present</div>
+						<div class="edu-what">
+							<strong>B.Sc. in Computer Science and Engineering</strong>
+							<span>American International University-Bangladesh. Major in Software Engineering.</span>
+						</div>
+					</li>
+					<li>
+						<div class="edu-when">2020 to 2021</div>
+						<div class="edu-what">
+							<strong>Higher Secondary Certificate, Science</strong>
+							<span>Cox's Bazar Government College. GPA 5.00 out of 5.00.</span>
+						</div>
+					</li>
+					<li>
+						<div class="edu-when">2014 to 2019</div>
+						<div class="edu-what">
+							<strong>Secondary School Certificate, Science</strong>
+							<span>Cox's Bazar Government High School. GPA 5.00 out of 5.00.</span>
+						</div>
+					</li>
+				</ol>
+			</div>
+		</div>
+	</section>
+
+	<!-- ============ EXPERIENCE ============ -->
+	<section class="section tint" id="experience">
+		<div class="wrap">
+			<div class="section-head reveal">
+				<h2>Work experience</h2>
+				<p>Leadership, volunteering and creative work outside the classroom.</p>
+			</div>
+
+			<ol class="jobs">
+				<li class="job reveal">
+					<div class="job-when">Feb 2025 to present</div>
+					<img class="job-logo" src="img/org-apac.webp" alt="" width="64" height="64" loading="lazy">
+					<div class="job-body">
+						<h3>Organizer</h3>
+						<p class="org"><a href="https://www.facebook.com/share/1A46NmuE33/?mibextid=wwXIfr" target="_blank" rel="noopener">AIUB Performing Arts Club</a></p>
+						<ul>
+							<li>Plan and coordinate cultural and performing-arts events within the university.</li>
+							<li>Work with club members on stage performances, logistics and promotion.</li>
+							<li>Keep events on schedule by managing performers, timings and technical arrangements.</li>
+						</ul>
+					</div>
+				</li>
+
+				<li class="job reveal">
+					<div class="job-when">2025 to present</div>
+					<img class="job-logo" src="img/org-pusab.webp" alt="" width="64" height="64" loading="lazy">
+					<div class="job-body">
+						<h3>Campus Ambassador</h3>
+						<p class="org"><a href="https://www.facebook.com/share/1Bgq9S1Jjx/?mibextid=wwXIfr" target="_blank" rel="noopener">PUSAB</a></p>
+					</div>
+				</li>
+
+				<li class="job reveal">
+					<div class="job-when">Jan 2022 to May 2022</div>
+					<img class="job-logo" src="img/org-restless.webp" alt="" width="64" height="64" loading="lazy">
+					<div class="job-body">
+						<h3>Volunteer</h3>
+						<p class="org"><a href="https://www.facebook.com/share/17gZNvpna8/?mibextid=wwXIfr" target="_blank" rel="noopener">Restless Beings</a>, implemented by Pulse Bangladesh</p>
+						<ul>
+							<li>Supported project operations, including data collection, event management and communication with community participants.</li>
+							<li>Helped plan and run social campaigns promoting education and human-rights awareness.</li>
+						</ul>
+					</div>
+				</li>
+
+				<li class="job reveal">
+					<div class="job-when">Mar 2020 to Oct 2022</div>
+					<img class="job-logo wide" src="img/org-coxsframe.webp" alt="" width="64" height="64" loading="lazy">
+					<div class="job-body">
+						<h3>Photographer</h3>
+						<p class="org"><a href="https://www.facebook.com/share/1BSnEyp2Ym/?mibextid=wwXIfr" target="_blank" rel="noopener">Cox's Frame Photography</a></p>
+						<ul>
+							<li>Specialised in event and lifestyle photography, with close attention to lighting, framing and storytelling.</li>
+						</ul>
+					</div>
+				</li>
+
+				<li class="job reveal">
+					<div class="job-when">2018 to 2020</div>
+					<img class="job-logo" src="img/org-cbyds.webp" alt="" width="64" height="64" loading="lazy">
+					<div class="job-body">
+						<h3>Member</h3>
+						<p class="org"><a href="https://www.facebook.com/share/1bVx8X7NkP/?mibextid=wwXIfr" target="_blank" rel="noopener">Cox's Bazar Youth Development Society</a></p>
+					</div>
+				</li>
+			</ol>
+		</div>
+	</section>
+
+	<!-- ============ PROJECTS ============ -->
+	<section class="section" id="projects">
+		<div class="wrap">
+			<div class="section-head reveal">
+				<h2>Projects</h2>
+				<p>Selected coursework and team projects. Select a project to open its code on GitHub.</p>
+			</div>
+
+			<!-- featured project -->
+			<article class="feature reveal">
+				<div class="feature-viewer">
+					<button class="feature-main" type="button" data-zoom aria-label="View larger">
+						<img id="ff-main" src="img/foodflow/home.webp" alt="FoodFlow home page with sign in and order buttons" width="1200" height="720">
+					</button>
+					<div class="thumbs" role="group" aria-label="FoodFlow screens">
+						<button type="button" class="thumb is-active" data-src="img/foodflow/home.webp" data-alt="FoodFlow home page with sign in and order buttons" aria-label="Home page"><img src="img/foodflow/home.webp" alt="" loading="lazy"></button>
+						<button type="button" class="thumb" data-src="img/foodflow/categories.webp" data-alt="Order page showing six food categories" aria-label="Food categories"><img src="img/foodflow/categories.webp" alt="" loading="lazy"></button>
+						<button type="button" class="thumb" data-src="img/foodflow/dishes.webp" data-alt="Dish cards with prices and order buttons" aria-label="Dishes"><img src="img/foodflow/dishes.webp" alt="" loading="lazy"></button>
+						<button type="button" class="thumb" data-src="img/foodflow/payment.webp" data-alt="Payment page with bKash, Nagad, cash and card options" aria-label="Payment"><img src="img/foodflow/payment.webp" alt="" loading="lazy"></button>
+						<button type="button" class="thumb" data-src="img/foodflow/dashboard.webp" data-alt="Owner dashboard with five management areas" aria-label="Owner dashboard"><img src="img/foodflow/dashboard.webp" alt="" loading="lazy"></button>
+					</div>
+				</div>
+				<div class="feature-text">
+					<p class="kind">Team project, 4 members</p>
+					<h3>FoodFlow: Restaurant Management System</h3>
+					<p>A desktop application with separate customer and owner sides. Customers create an account, browse the menu, order from six food categories and pay by bKash, Nagad, card or cash on delivery.</p>
+					<p>Owners manage restaurants, employees, food stock, waiters and chefs from one dashboard. All records are saved to files, so data is kept between sessions.</p>
+					<ul class="tags">
+						<li>Java</li><li>Swing</li><li>File storage</li><li>Object-oriented design</li>
+					</ul>
+					<div class="feature-actions">
+						<a class="btn btn-primary" id="ff-repo" href="https://github.com/numannurhelaly" target="_blank" rel="noopener">View on GitHub <svg class="i"><use href="#i-github-arrow"/></svg></a>
+					</div>
+				</div>
+			</article>
+
+			<!-- more projects: edit js/projects.js, they appear here automatically -->
+			<h3 class="cards-title" id="more-title" hidden>More projects</h3>
+			<div class="cards" id="project-list"></div>
+		</div>
+	</section>
+
+	<!-- ============ SKILLS ============ -->
+	<section class="section tint" id="skills">
+		<div class="wrap">
+			<div class="section-head reveal">
+				<h2>Skills</h2>
+				<p>What I use for coursework, projects and teamwork.</p>
+			</div>
+
+			<div class="skills-grid">
+				<div class="skill-group reveal">
+					<h3>Programming</h3>
+					<ul class="chips"><li>Java</li><li>C++</li><li>Python</li><li>C#</li></ul>
+				</div>
+				<div class="skill-group reveal">
+					<h3>Software and tools</h3>
+					<ul class="chips"><li>MATLAB Simulink</li><li>AutoCAD</li><li>Microsoft Word</li><li>PowerPoint</li><li>Excel</li><li>Canva</li></ul>
+				</div>
+				<div class="skill-group reveal">
+					<h3>Working with people</h3>
+					<ul class="chips"><li>Teamwork</li><li>Leadership</li><li>Communication</li><li>Time management</li><li>Project management</li></ul>
+				</div>
+				<div class="skill-group reveal">
+					<h3>Thinking</h3>
+					<ul class="chips"><li>Problem solving</li><li>Analytical thinking</li><li>Self-motivation</li></ul>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- ============ CONTACT ============ -->
+	<section class="section contact" id="contact">
+		<div class="wrap contact-grid">
+			<div class="contact-info reveal reveal-left">
+				<h2>Get in touch</h2>
+				<p class="big">Have a project, internship or question? Send me a message and I will reply by email.</p>
+
+				<ul class="contact-list">
+					<li><svg class="i"><use href="#i-mail"/></svg><a href="mailto:numan.nur.helaly@gmail.com">numan.nur.helaly@gmail.com</a></li>
+					<li><svg class="i"><use href="#i-phone"/></svg><a href="tel:+8801619128474">+880 1619-128474</a></li>
+					<li><svg class="i"><use href="#i-pin"/></svg><span>Nikunja 2, Dhaka, Bangladesh</span></li>
+				</ul>
+
+				<ul class="social" aria-label="Social profiles">
+					<li><a href="https://github.com/numannurhelaly" aria-label="GitHub" rel="noopener" target="_blank"><svg class="i"><use href="#i-github"/></svg></a></li>
+					<li><a href="https://www.linkedin.com/in/numan-nur-helaly-aa6734338" aria-label="LinkedIn" rel="noopener" target="_blank"><svg class="i"><use href="#i-linkedin"/></svg></a></li>
+					<li><a href="https://www.facebook.com/numan.helaly/" aria-label="Facebook" rel="noopener" target="_blank"><svg class="i"><use href="#i-facebook"/></svg></a></li>
+					<li><a href="https://www.instagram.com/numan.helaly?igsh=NWNndDV5eWM1N3Zk&amp;utm_source=qr" aria-label="Instagram" rel="noopener" target="_blank"><svg class="i"><use href="#i-instagram"/></svg></a></li>
+				</ul>
+			</div>
+
+			<form class="contact-form reveal reveal-right" id="contact-form" novalidate>
+				<div class="field">
+					<label for="cf-name">Your name</label>
+					<input id="cf-name" name="name" type="text" autocomplete="name" required>
+					<p class="err" id="err-name"></p>
+				</div>
+				<div class="field">
+					<label for="cf-email">Your email</label>
+					<input id="cf-email" name="email" type="email" autocomplete="email" required>
+					<p class="err" id="err-email"></p>
+				</div>
+				<div class="field">
+					<label for="cf-subject">Subject</label>
+					<input id="cf-subject" name="subject" type="text" placeholder="For example: Internship opportunity">
+				</div>
+				<div class="field">
+					<label for="cf-message">Message</label>
+					<textarea id="cf-message" name="message" rows="6" required></textarea>
+					<p class="err" id="err-message"></p>
+				</div>
+				<!-- spam trap: real visitors never see or fill this -->
+				<input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+				<button class="btn btn-primary" type="submit" id="cf-send">Send message</button>
+				<p class="status" id="cf-status" role="status" aria-live="polite"></p>
+			</form>
+		</div>
+	</section>
+
+	</main>
+
+	<!-- ============ FOOTER ============ -->
+	<footer class="site-footer">
+		<div class="wrap footer-row">
+			<p>&copy; <span id="year">2026</span> Numan Nur Helaly. All rights reserved.</p>
+			<a class="to-top" href="#top">Back to top <svg class="i"><use href="#i-up"/></svg></a>
+		</div>
+	</footer>
+
+	<!-- image viewer -->
+	<dialog class="lightbox" id="lightbox" aria-label="Image viewer">
+		<button class="lb-close" type="button" aria-label="Close" id="lb-close"><svg class="i"><use href="#i-close"/></svg></button>
+		<img id="lb-img" src="" alt="">
+	</dialog>
+
+	<script src="js/config.js"></script>
+	<script src="js/projects.js"></script>
+	<script src="js/main.js"></script>
+</body>
+</html>
